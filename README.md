@@ -44,4 +44,4 @@ Created by **Goon Jain**.
 
 B.Tech CSE (AI & Data Science) student interested in programming and learning through hands-on practice.
 
-- GitHub: [@goonjain](https://github.com/goonjain) this is what chatgpt gave
+- GitHub: [@goonjain](https://github.com/goonjain) 
